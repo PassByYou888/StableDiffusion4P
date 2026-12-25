@@ -1,47 +1,51 @@
 # StableDiffusion4P
 
-> **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
+> **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net/capabilities.html?cat=vision](https://zpascal.net/capabilities.html?cat=vision) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/StableDiffusion4P/issues)
+
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
+
+> **开发理念：以人为本，AI 辅助。** 老张的所有项目都遵循这一原则：没有 AI，人也能胜任并接手继续现有的开发。例如，你可以拿一个仓库的代码，完全脱离 AI 独立继续开发，只依靠源码、文档和常规工程流程；AI 是加速开发的力量，而不是接手项目的门槛。
 
 ---
 
-## Dependencies
+## 依赖
 
-- This repository is a standalone project and declares no mandatory dependency on other repositories in the family; toolchains, third-party components, models and other build/runtime requirements are described in the corresponding sections above.
-
----
-
-## Technology Systems
-
-Classified by source files:
-
-- The repository is currently empty; no source files are available for taxonomy classification.
+- 本仓库是独立项目，不声明对家族内其他仓库的强制依赖；工具链、第三方组件、模型与其他构建/运行要求见上文对应章节。
 
 ---
 
-## Code Statistics
+## 技术体系
 
-- Code lines (non-empty, non-comment): 0
-- Physical lines: 0
-- Code files: 0
-- Languages: no source files yet
-- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
+按源码文件归类：
+
+- 仓库目前为空；没有源文件可供归类。
 
 ---
 
-## Hypothetical AI Regeneration Cost Estimate
+## 代码量统计
 
-> Note: This repository was not necessarily written entirely by AI; much of the code may be human-written. The figures below are only a hypothetical budget for regenerating the entire codebase with AI from scratch, not actual expenses. Based on December 2026 API list prices (1 USD ≈ 7.1 CNY), assuming daytime work (no DeepSeek off-peak discount) and, based on statistical estimates, an average of 3 or more failed attempts per project; here we conservatively assume 3 failures (1 success + 3 failed retries = 4 attempts in total), with 5x source tokens for input and 2x for output per attempt, excluding caching and Batch discounts.
+- 代码行（非空、非注释）：0
+- 物理行：0
+- 代码文件：0
+- 语言：尚无源文件
+- 统计规则：代码行为非空、非注释行；不含二进制与窗体/工程描述文件。
+
+---
+
+## AI 重生成成本假设估算
+
+> 说明：本仓库不一定完全由 AI 编写，很多代码可能是人工编写的。下面的数字只是用 AI 从零重生成整个代码库的假设性预算，不是实际支出。基于 2026 年 12 月的 API 标价（1 美元 ≈ 7.1 元人民币），假设白天工作（不用 DeepSeek 空闲时段折扣），并依据统计估算每个项目平均失败 3 次以上；这里保守假设失败 3 次（1 次成功 + 3 次失败重试 = 共 4 次尝试），每次尝试输入按源 token 的 5 倍、输出按 2 倍计算，不含缓存与 Batch 折扣。
 >
-> No project is conjured out of thin air: every project is built through repeated failures, setbacks, and retries, which is the normal way an AI agent develops software. Before agents and the AI era became mainstream, the author also frequently overturned his own designs and architectures; each overturn was a step forward, and each overturn meant starting over from scratch. Traces of this evolution can be seen in projects such as ZServer4D and in the path from ZNet to ZNetV2.
+> 没有项目是凭空变出来的：每个项目都经过反复失败、挫折与重试，这正是 AI 智能体开发软件的常态。在智能体与 AI 时代成为主流之前，作者也经常推翻自己的设计与架构；每一次推翻都是向前一步，每一次推翻都意味着从零重来。这种演进的痕迹可以在 ZServer4D 等项目中，以及从 ZNet 到 ZNetV2 的路径上看到。
 
-- Source size: about 0 tokens (estimated at 3.34 characters/token)
-- Estimated token consumption: about 0 input tokens, about 0 output tokens
-- DeepSeek (deepseek-v4-pro daytime): about ¥0.00 ($0.00)
-- Claude (Claude Sonnet 5.5/5.6): about ¥0.00 ($0.00)
-- GPT (GPT-6.2 Sol): about ¥0.00 ($0.00)
+- 源码规模：约 0 tokens（按 3.34 字符/token 估算）
+- 估算 token 消耗：输入约 0 tokens，输出约 0 tokens
+- DeepSeek（deepseek-v4-pro 白天价）：约 0.00 元人民币（0.00 美元）
+- Claude（Claude Sonnet 5.5/5.6）：约 0.00 元人民币（0.00 美元）
+- GPT（GPT-6.2 Sol）：约 0.00 元人民币（0.00 美元）
 
 ---
 
-## About the author
+## 关于作者
 
-**Lao Zhang (QQ: 600585)** — independent developer (PassByYou888), maintaining the Z-family open-source projects. Projects and feedback: <https://github.com/PassByYou888>.
+**老张（QQ：600585）** —— 独立开发者（PassByYou888），长期维护 Z 系开源项目。项目与反馈：<https://github.com/PassByYou888>。
